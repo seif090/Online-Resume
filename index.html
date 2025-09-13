@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Resume</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background: #f4f4f4;
+            color: #333;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 20px auto;
+            padding: 20px;
+            background: #fff;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        header {
+            text-align: center;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            color: #333;
+        }
+
+        header p {
+            margin: 5px 0;
+            font-size: 1.1em;
+            color: #555;
+        }
+
+        header a {
+            color: #337ab7;
+            text-decoration: none;
+        }
+
+        header a:hover {
+            text-decoration: underline;
+        }
+
+        h2 {
+            font-size: 1.8em;
+            color: #333;
+            border-bottom: 2px solid #337ab7;
+            padding-bottom: 5px;
+            margin-top: 30px;
+        }
+
+        .section {
+            margin-bottom: 20px;
+        }
+
+        .section .content {
+            margin-left: 20px;
+        }
+
+        .job, .school {
+            margin-bottom: 20px;
+        }
+
+        .job h3, .school h3 {
+            margin: 0;
+            font-size: 1.4em;
+            color: #337ab7;
+        }
+
+        .job p, .school p {
+            margin: 5px 0;
+        }
+
+        .skills ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .skills li {
+            display: inline-block;
+            background: #337ab7;
+            color: #fff;
+            padding: 5px 15px;
+            margin: 5px 5px 5px 0;
+            border-radius: 5px;
+            font-size: 1em;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            padding-top: 10px;
+            border-top: 1px solid #ddd;
+            font-size: 0.9em;
+            color: #777;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+                padding: 10px;
+            }
+
+            header h1 {
+                font-size: 2em;
+            }
+
+            h2 {
+                font-size: 1.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Seif Tarek</h1>
+            <p>Software Engineer</p>
+            <p>
+                &lt;<a href="mailto:seiftarek090@gmail.com">seiftarek090@gmail.com</a> |
+                (123) 456-7890 |
+                <a href="https://www.linkedin.com/in/seif-tarek-a88567254/" target="_blank" rel="noopener">linkedin.com/seif-tarek-a88567254</a> |
+                <a href="https://github.com/seif090" target="_blank" rel="noopener">github.com/seif090</a>
+            </p>
+        </header>
+
+        <main>
+            <section id="summary" class="section">
+                <h2>Summary</h2>
+                <div class="content">
+                    <p>Highly motivated and experienced Software Engineer with a proven track record of designing, developing, and deploying high-quality software solutions. Proficient in multiple programming languages and frameworks, with a strong focus on writing clean, efficient, and maintainable code.</p>
+                </div>
+            </section>
+
+            <section id="experience" class="section">
+                <h2>Work Experience</h2>
+                <div class="content">
+                    <div class="job">
+                        <h3>Junior Full Stack Developer</h3>
+                        <p><strong>Amac company</strong> |Alexandria, Egypt | 2022 - Present</p>
+                        <ul>
+                            <li>Developed and maintained web applications using Angular, .Net, and SQL Server.</li>
+                            <li>Collaborated with cross-functional teams to design and implement new features.</li>
+                            <li>Optimized application performance through code optimization and database tuning.</li>
+                        </ul>
+                    </div>
+                    <div class="job">
+                        <h3>Software Engineer</h3>
+                        <p><strong>Freelancer</strong> </p>
+                        <ul>
+                            <li>Developed and maintained microservices for a large-scale distributed system.</li>
+                            <li>Improved application performance by 15% through code optimization and database tuning.</li>
+                            <li>Participated in an agile development process, including sprint planning, daily stand-ups, and retrospectives.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="education" class="section">
+                <h2>Education</h2>
+                <div class="content">
+                
+                    <div class="school">
+                        <h3>Bachelor of Construction and Architecture</h3>
+                        <p><strong>Alexandria University</strong> | Alexandria, Egypt | 2015 - 2024</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="skills" class="section">
+                <h2>Skills</h2>
+                <div class="content skills">
+                    <ul>
+                        <li>JavaScript</li>
+                        <li>Python</li>
+                        <li>CSharp</li>
+                        <li>ASP .NET</li>
+                        <li>Angular</li>
+                        <li>React</li>
+                        <li>Node.js</li>
+                        <li>SQL</li>
+                        <li>NoSQL</li>
+                        <li>Docker</li>
+                        <li>AWS</li>
+                        <li>Agile Methodologies</li>
+                    </ul>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 Seif Tarek. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
